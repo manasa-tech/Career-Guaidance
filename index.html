@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Career Guidance and Information Portal - explore careers, take the assessment, follow roadmaps and find courses.">
+  <meta name="theme-color" content="#1d4ed8">
+  <title>Career Guidance and Information Portal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231d4ed8'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle' fill='white'%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-view="home">
+        <span class="brand-logo" aria-hidden="true">🎓</span>
+        <span class="brand-text">Career<strong>Guide</strong></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="navLinks" aria-label="Main navigation">
+        <a href="#home" data-view="home">Home</a>
+        <a href="#guidance" data-view="guidance">Guidance</a>
+        <a href="#assessment" data-view="assessment">Assessment</a>
+        <a href="#careers" data-view="careers">Careers</a>
+        <a href="#resources" data-view="resources">Learning</a>
+        <a href="#dashboard" data-view="dashboard">Dashboard <span class="badge" id="favBadge">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <noscript><div class="container"><p class="notice">This portal needs JavaScript enabled to work.</p></div></noscript>
+
+  <main id="main">
+
+    <!-- ===== HOME ===== -->
+    <section class="view" id="view-home" aria-label="Home">
+      <div class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <span class="pill">Career Guidance and Information Portal</span>
+            <h1>Find the career that fits <span class="accent">you</span>.</h1>
+            <p class="lead">Discover your interests and skills, get personalised career recommendations, follow step-by-step roadmaps and learn with curated courses — all in one place.</p>
+            <div class="btn-row">
+              <button class="btn btn-primary" data-go="assessment">Take the Career Assessment</button>
+              <button class="btn btn-light" data-go="careers">Explore Careers</button>
+            </div>
+            <ul class="hero-points">
+              <li>✔ Free &amp; private — data stays in your browser</li>
+              <li>✔ 12 in-demand careers with roadmaps</li>
+            </ul>
+          </div>
+          <div class="hero-card" aria-hidden="true">
+            <div class="hc-row"><span class="hc-ico">💻</span><div><strong>Software Developer</strong><small>92% match</small></div></div>
+            <div class="bar"><span style="width:92%"></span></div>
+            <div class="hc-row"><span class="hc-ico">📊</span><div><strong>Data Scientist</strong><small>81% match</small></div></div>
+            <div class="bar"><span style="width:81%"></span></div>
+            <div class="hc-row"><span class="hc-ico">🛡️</span><div><strong>Cybersecurity Analyst</strong><small>68% match</small></div></div>
+            <div class="bar"><span style="width:68%"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats-row" id="homeStats"></div>
+
+        <div class="section-head">
+          <h2>How it works</h2>
+          <p>Four simple steps from confusion to a clear plan.</p>
+        </div>
+        <div class="grid grid-4">
+          <article class="card step-card"><span class="step-no">1</span><h3>Tell us about you</h3><p>Pick your interests, skills and preferred way of working in the assessment.</p></article>
+          <article class="card step-card"><span class="step-no">2</span><h3>Get recommendations</h3><p>See your best-matching careers ranked by a match percentage.</p></article>
+          <article class="card step-card"><span class="step-no">3</span><h3>Follow a roadmap</h3><p>Open any career to view its roadmap and tick off each step as you go.</p></article>
+          <article class="card step-card"><span class="step-no">4</span><h3>Learn &amp; track</h3><p>Use curated courses and track everything on your student dashboard.</p></article>
+        </div>
+
+        <div class="section-head">
+          <h2>Featured careers</h2>
+          <p>Popular paths for engineering students.</p>
+        </div>
+        <div class="grid grid-3" id="featuredCareers"></div>
+        <div class="center"><button class="btn btn-outline" data-go="careers">View all careers →</button></div>
+      </div>
+    </section>
+
+    <!-- ===== GUIDANCE ===== -->
+    <section class="view" id="view-guidance" aria-label="Career guidance">
+      <div class="page-head">
+        <div class="container">
+          <h1>Career Guidance</h1>
+          <p>A simple framework to help you decide what to do after (and during) your engineering degree.</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="grid grid-2">
+          <article class="card">
+            <h3>🧭 The 4-step approach</h3>
+            <ol class="plain-list">
+              <li><strong>Know yourself.</strong> List what you enjoy, what you are good at and what matters to you (money, stability, creativity, impact).</li>
+              <li><strong>Explore options.</strong> Read about different careers, their daily work, salary range and demand.</li>
+              <li><strong>Make a plan.</strong> Choose one or two careers and follow their roadmap semester by semester.</li>
+              <li><strong>Take action.</strong> Build projects, join clubs, do internships and review your plan every six months.</li>
+            </ol>
+          </article>
+          <article class="card">
+            <h3>💡 Tips for 2nd-year students</h3>
+            <ul class="plain-list">
+              <li>Strengthen fundamentals: maths, programming, core subjects.</li>
+              <li>Build 2–3 small projects and put them on GitHub.</li>
+              <li>Apply for summer internships and workshops.</li>
+              <li>Join a technical club or hackathon team.</li>
+              <li>Improve communication — it matters in every career.</li>
+              <li>Learn one new skill every semester.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="section-head">
+          <h2>Where does your branch lead?</h2>
+          <p>Pick your branch to see related career categories.</p>
+        </div>
+        <div class="grid grid-3" id="branchCards">
+          <article class="card branch">
+            <h3>💻 CSE / IT</h3>
+            <p>Software, data, AI, security and cloud careers fit naturally.</p>
+            <div class="btn-row"><button class="btn btn-small btn-outline" data-cat="Software">Software</button><button class="btn btn-small btn-outline" data-cat="Data &amp; AI">Data &amp; AI</button><button class="btn btn-small btn-outline" data-cat="Security">Security</button></div>
+          </article>
+          <article class="card branch">
+            <h3>🔌 ECE / EEE</h3>
+            <p>Embedded, IoT, electronics design and also software roles.</p>
+            <div class="btn-row"><button class="btn btn-small btn-outline" data-cat="Core Engineering">Core Engg</button><button class="btn btn-small btn-outline" data-cat="Cloud &amp; Systems">Cloud &amp; Systems</button></div>
+          </article>
+          <article class="card branch">
+            <h3>⚙️ Mechanical / Civil / Biomedical</h3>
+            <p>Design, structures, healthcare technology and management.</p>
+            <div class="btn-row"><button class="btn btn-small btn-outline" data-cat="Core Engineering">Core Engg</button><button class="btn btn-small btn-outline" data-cat="Management">Management</button></div>
+          </article>
+        </div>
+
+        <div class="section-head">
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq">
+          <details><summary>I don't know what I like. Where do I start?</summary><p>Take the career assessment on this portal. It uses your interests and skills to suggest careers. Then read the details of the top matches and try a free beginner course for each.</p></details>
+          <details><summary>Should I choose a core or an IT career?</summary><p>Choose based on interest, not trends. Core careers reward deep fundamentals; IT careers offer many entry points. Skills like programming and data analysis help in both.</p></details>
+          <details><summary>Are the salary figures exact?</summary><p>No. Salaries here are sample approximate ranges for learning purposes only. Real offers depend on company, city, skills and experience.</p></details>
+          <details><summary>When should I start preparing?</summary><p>Now. Second year is ideal: you know the basics, still have time to build projects and can apply for internships next year.</p></details>
+          <details><summary>Where is my data stored?</summary><p>Only in your own browser (localStorage). Nothing is sent to a server. Clearing site data or using the Reset button on the dashboard removes it.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ASSESSMENT ===== -->
+    <section class="view" id="view-assessment" aria-label="Career assessment">
+      <div class="page-head">
+        <div class="container">
+          <h1>Career Assessment</h1>
+          <p>Select your interests and skills to get personalised career recommendations.</p>
+        </div>
+      </div>
+      <div class="container">
+        <form id="assessForm" class="card form-card" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="nameInput">Your name</label>
+              <input type="text" id="nameInput" maxlength="40" placeholder="e.g. Aarav" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="eduSelect">Current level</label>
+              <select id="eduSelect">
+                <option value="1st Year">1st Year B.E./B.Tech</option>
+                <option value="2nd Year" selected>2nd Year B.E./B.Tech</option>
+                <option value="3rd Year">3rd Year B.E./B.Tech</option>
+                <option value="Final Year">Final Year B.E./B.Tech</option>
+                <option value="Diploma">Diploma</option>
+                <option value="12th">12th Standard</option>
+              </select>
+            </div>
+          </div>
+
+          <fieldset class="field">
+            <legend>1. What interests you? <small>(select all that apply)</small></legend>
+            <div class="chips" id="interestChips"></div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>2. What are your skills / strengths? <small>(select all that apply)</small></legend>
+            <div class="chips" id="skillChips"></div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>3. Which kind of work would you enjoy most?</legend>
+            <div class="radio-grid" id="styleOptions"></div>
+          </fieldset>
+
+          <p class="form-error" id="assessError" role="alert" hidden></p>
+          <div class="btn-row">
+            <button type="submit" class="btn btn-primary">Get My Recommendations</button>
+            <button type="button" class="btn btn-outline" id="assessReset">Clear Selection</button>
+            <button type="button" class="btn btn-light" id="assessDemo">Try Demo Student</button>
+          </div>
+        </form>
+
+        <div id="assessResults" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ===== CAREERS ===== -->
+    <section class="view" id="view-careers" aria-label="Careers">
+      <div class="page-head">
+        <div class="container">
+          <h1>Explore Careers</h1>
+          <p>Search, filter and save the careers you like.</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="card filter-bar">
+          <div class="field grow">
+            <label for="searchInput">Search</label>
+            <input type="search" id="searchInput" placeholder="Search by title, skill or tool…">
+          </div>
+          <div class="field">
+            <label for="catFilter">Category</label>
+            <select id="catFilter"><option value="all">All categories</option></select>
+          </div>
+          <div class="field">
+            <label for="demandFilter">Demand</label>
+            <select id="demandFilter">
+              <option value="all">Any demand</option>
+              <option value="Very High">Very High</option>
+              <option value="High">High</option>
+              <option value="Medium">Medium</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="sortSelect">Sort by</label>
+            <select id="sortSelect">
+              <option value="name">Name (A–Z)</option>
+              <option value="demand">Demand (high → low)</option>
+              <option value="salary">Salary (high → low)</option>
+            </select>
+          </div>
+          <label class="check-inline"><input type="checkbox" id="savedOnly"> Saved only</label>
+          <button class="btn btn-outline btn-small" id="clearFilters" type="button">Clear</button>
+        </div>
+        <p class="result-count" id="resultCount" aria-live="polite"></p>
+        <div class="grid grid-3" id="careerGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== LEARNING RESOURCES ===== -->
+    <section class="view" id="view-resources" aria-label="Courses and learning resources">
+      <div class="page-head">
+        <div class="container">
+          <h1>Courses &amp; Learning Resources</h1>
+          <p>Suggested courses for every career. Links open the learning platform's website.</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="card filter-bar">
+          <div class="field grow">
+            <label for="resSearch">Search courses</label>
+            <input type="search" id="resSearch" placeholder="e.g. Python, security, design…">
+          </div>
+          <div class="field">
+            <label for="resLevel">Level</label>
+            <select id="resLevel">
+              <option value="all">All levels</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+          </div>
+          <label class="check-inline"><input type="checkbox" id="resFree"> Free only</label>
+        </div>
+        <p class="result-count" id="resCount" aria-live="polite"></p>
+        <div class="grid grid-3" id="resGrid"></div>
+
+        <div class="section-head">
+          <h2>Useful free platforms</h2>
+          <p>Bookmark these for learning throughout your degree.</p>
+        </div>
+        <div class="grid grid-4" id="platformGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== DASHBOARD ===== -->
+    <section class="view" id="view-dashboard" aria-label="Student dashboard">
+      <div class="page-head">
+        <div class="container">
+          <h1>Student Dashboard</h1>
+          <p id="dashWelcome">Your profile, saved careers and progress.</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="stats-row" id="dashStats"></div>
+
+        <div class="grid grid-2 dash-grid">
+          <article class="card">
+            <h3>👤 Student profile</h3>
+            <form id="profileForm" novalidate>
+              <div class="field"><label for="pName">Name</label><input type="text" id="pName" maxlength="40"></div>
+              <div class="field"><label for="pBranch">Branch</label>
+                <select id="pBranch">
+                  <option value="">Select branch</option>
+                  <option>Computer Science / IT</option>
+                  <option>Electronics &amp; Communication</option>
+                  <option>Electrical</option>
+                  <option>Mechanical</option>
+                  <option>Civil</option>
+                  <option>Biomedical</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="field"><label for="pYear">Year</label>
+                <select id="pYear">
+                  <option value="">Select year</option>
+                  <option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>Final Year</option>
+                </select>
+              </div>
+              <div class="field"><label for="pGoal">Career goal</label><input type="text" id="pGoal" maxlength="80" placeholder="e.g. Get a software internship"></div>
+              <div class="btn-row">
+                <button type="submit" class="btn btn-primary btn-small">Save Profile</button>
+                <button type="button" class="btn btn-light btn-small" id="loadDemo">Load Demo Student</button>
+              </div>
+            </form>
+          </article>
+
+          <article class="card">
+            <h3>🎯 Your top recommendations</h3>
+            <div id="dashRecs"></div>
+          </article>
+        </div>
+
+        <div class="section-head"><h2>❤️ Saved careers &amp; roadmap progress</h2></div>
+        <div class="grid grid-2" id="dashSaved"></div>
+
+        <div class="center danger-zone">
+          <button class="btn btn-danger btn-small" id="resetAll" type="button">Reset all saved data</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Career Guidance and Information Portal</strong>
+        <p>2nd-year engineering mini project · Built with HTML5, CSS3 &amp; JavaScript</p>
+      </div>
+      <p class="small">Career data, salaries and courses are sample information for learning purposes. © <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <!-- ===== CAREER DETAILS MODAL ===== -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close="1"></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close details">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
